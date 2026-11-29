@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/payalvts06/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/payalvts06/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/payalvts06/LeetCode/tree/master/0344-reverse-string) |
 ## Hash Table
@@ -23,9 +24,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/payalvts06/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0040-combination-sum-ii](https://github.com/payalvts06/LeetCode/tree/master/0040-combination-sum-ii) |
 ## Backtracking
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/payalvts06/LeetCode/tree/master/0040-combination-sum-ii) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/payalvts06/LeetCode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
