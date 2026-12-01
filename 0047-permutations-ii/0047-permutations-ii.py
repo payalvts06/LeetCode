@@ -16,12 +16,3 @@ class Solution:
                 nums[i],nums[index]=nums[index],nums[i]
         permu(0)
         return ans   
-
-
-
-
-
-
-
-
-        
