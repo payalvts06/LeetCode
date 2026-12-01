@@ -20,16 +20,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/payalvts06/LeetCode/tree/master/0047-permutations-ii) |
 | [0242-valid-anagram](https://github.com/payalvts06/LeetCode/tree/master/0242-valid-anagram) |
 ## Array
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/payalvts06/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0040-combination-sum-ii](https://github.com/payalvts06/LeetCode/tree/master/0040-combination-sum-ii) |
+| [0047-permutations-ii](https://github.com/payalvts06/LeetCode/tree/master/0047-permutations-ii) |
 ## Backtracking
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/payalvts06/LeetCode/tree/master/0040-combination-sum-ii) |
+| [0047-permutations-ii](https://github.com/payalvts06/LeetCode/tree/master/0047-permutations-ii) |
 ## Trie
 |  |
 | ------- |
