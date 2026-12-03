@@ -35,8 +35,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0040-combination-sum-ii](https://github.com/payalvts06/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0047-permutations-ii](https://github.com/payalvts06/LeetCode/tree/master/0047-permutations-ii) |
+| [0052-n-queens-ii](https://github.com/payalvts06/LeetCode/tree/master/0052-n-queens-ii) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/payalvts06/LeetCode/tree/master/0014-longest-common-prefix) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/payalvts06/LeetCode/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
