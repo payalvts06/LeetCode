@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/payalvts06/LeetCode/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/payalvts06/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/payalvts06/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/payalvts06/LeetCode/tree/master/0344-reverse-string) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/payalvts06/LeetCode/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/payalvts06/LeetCode/tree/master/0012-integer-to-roman) |
 | [0242-valid-anagram](https://github.com/payalvts06/LeetCode/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
@@ -44,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/payalvts06/LeetCode/tree/master/0052-n-queens-ii) |
+## Math
+|  |
+| ------- |
+| [0012-integer-to-roman](https://github.com/payalvts06/LeetCode/tree/master/0012-integer-to-roman) |
 <!---LeetCode Topics End-->
