@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/payalvts06/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0027-remove-element](https://github.com/payalvts06/LeetCode/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/payalvts06/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0344-reverse-string](https://github.com/payalvts06/LeetCode/tree/master/0344-reverse-string) |
 ## String
 |  |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/payalvts06/LeetCode/tree/master/0047-permutations-ii) |
+| [0088-merge-sorted-array](https://github.com/payalvts06/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/payalvts06/LeetCode/tree/master/0242-valid-anagram) |
 ## Array
 |  |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/payalvts06/LeetCode/tree/master/0027-remove-element) |
 | [0040-combination-sum-ii](https://github.com/payalvts06/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0047-permutations-ii](https://github.com/payalvts06/LeetCode/tree/master/0047-permutations-ii) |
+| [0088-merge-sorted-array](https://github.com/payalvts06/LeetCode/tree/master/0088-merge-sorted-array) |
 ## Backtracking
 |  |
 | ------- |
