@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/payalvts06/LeetCode/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/payalvts06/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/payalvts06/LeetCode/tree/master/0217-contains-duplicate) |
+| [0704-binary-search](https://github.com/payalvts06/LeetCode/tree/master/0704-binary-search) |
 ## Backtracking
 |  |
 | ------- |
@@ -69,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/payalvts06/LeetCode/tree/master/0005-longest-palindromic-substring) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/payalvts06/LeetCode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
