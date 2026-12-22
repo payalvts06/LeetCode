@@ -62,10 +62,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/payalvts06/LeetCode/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/payalvts06/LeetCode/tree/master/0012-integer-to-roman) |
+| [0070-climbing-stairs](https://github.com/payalvts06/LeetCode/tree/master/0070-climbing-stairs) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/payalvts06/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0070-climbing-stairs](https://github.com/payalvts06/LeetCode/tree/master/0070-climbing-stairs) |
 ## Manacher
 |  |
 | ------- |
@@ -74,4 +76,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/payalvts06/LeetCode/tree/master/0704-binary-search) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/payalvts06/LeetCode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
